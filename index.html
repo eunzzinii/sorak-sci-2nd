@@ -320,8 +320,8 @@ function drawOhm(dt){
   g.fillStyle='#333';g.font='bold 16px sans-serif';g.textAlign='center';g.fillText('저항 R = '+R+' Ω',380,28);
   // battery bottom
   g.fillStyle='#fff';g.fillRect(310,240,100,40);
-  g.strokeStyle='#333';g.lineWidth=4;g.beginPath();g.moveTo(340,242);g.lineTo(340,278);g.stroke();
-  g.lineWidth=7;g.beginPath();g.moveTo(360,252);g.lineTo(360,268);g.stroke();
+  g.strokeStyle='#333';g.lineWidth=4;g.beginPath();g.moveTo(360,242);g.lineTo(360,278);g.stroke();
+  g.lineWidth=7;g.beginPath();g.moveTo(340,252);g.lineTo(340,268);g.stroke();
   g.fillStyle='#2f6df6';g.font='bold 15px sans-serif';g.fillText('−',320,262);g.fillStyle='#d93f3f';g.fillText('+',382,262);
   g.fillStyle='#333';g.fillText(V+' V',350,296);
   // ammeter
@@ -377,8 +377,8 @@ function drawSP(){
     if(!rm){Rt=R1+R2;It=V/Rt;I1=I2=It;V1=It*R1;V2=It*R2}
     wire(g,[[80,280],[620,280],[620,60],[80,60],[80,280]]);
     g.fillStyle='#fff';g.fillRect(325,260,70,40);
-    g.strokeStyle='#333';g.lineWidth=4;g.beginPath();g.moveTo(342,266);g.lineTo(342,294);g.stroke();
-    g.lineWidth=7;g.beginPath();g.moveTo(358,260);g.lineTo(358,300);g.stroke();
+    g.strokeStyle='#333';g.lineWidth=4;g.beginPath();g.moveTo(358,262);g.lineTo(358,298);g.stroke();
+    g.lineWidth=7;g.beginPath();g.moveTo(342,272);g.lineTo(342,288);g.stroke();
     g.fillStyle='#2f6df6';g.font='bold 15px sans-serif';g.textAlign='center';g.fillText('−',328,282);g.fillStyle='#d93f3f';g.fillText('+',376,282);
     bulb(g,250,60,Math.min(1,I1*V1/30),rm,'전구1 ('+R1+'Ω)');bulb(g,450,60,Math.min(1,I2*V2/30),false,'전구2 ('+R2+'Ω)');
     g.fillStyle='#333';g.font='14px sans-serif';g.fillText('전류 I = '+It.toFixed(2)+' A (어디서나 같음)',350,170);
@@ -388,8 +388,8 @@ function drawSP(){
     wire(g,[[100,60],[500,60]]);wire(g,[[100,280],[500,280]]);wire(g,[[100,60],[100,280]]);
     wire(g,[[300,60],[300,280]]);wire(g,[[500,60],[500,280]]);
     g.fillStyle='#fff';g.fillRect(80,150,40,40);
-    g.strokeStyle='#333';g.lineWidth=4;g.beginPath();g.moveTo(84,176);g.lineTo(116,176);g.stroke();
-    g.lineWidth=7;g.beginPath();g.moveTo(88,160);g.lineTo(112,160);g.stroke();
+    g.strokeStyle='#333';g.lineWidth=4;g.beginPath();g.moveTo(82,160);g.lineTo(118,160);g.stroke();
+    g.lineWidth=7;g.beginPath();g.moveTo(92,176);g.lineTo(108,176);g.stroke();
     g.fillStyle='#d93f3f';g.font='bold 15px sans-serif';g.textAlign='left';g.fillText('+',126,164);g.fillStyle='#2f6df6';g.fillText('−',126,186);
     bulb(g,300,170,Math.min(1,I1*V1/30),rm,'전구1 ('+R1+'Ω)');bulb(g,500,170,Math.min(1,I2*V2/30),false,'전구2 ('+R2+'Ω)');
     g.fillStyle='#333';g.font='14px sans-serif';g.textAlign='left';
